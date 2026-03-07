@@ -1,0 +1,16 @@
+# Ignore system folders
+$RECYCLE.BIN/
+System Volume Information/
+
+# Ignore everything
+*
+
+# But allow these folders and their contents
+!numpy.session/
+!numpy.session/**
+
+!pandas.session/
+!pandas.session/**
+
+!README.md
+!.gitignore
