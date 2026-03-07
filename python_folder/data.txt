@@ -1,0 +1,5 @@
+Hello, World!
+This is a sample text file.
+Appending a new line to the file.
+
+Additional line added.
